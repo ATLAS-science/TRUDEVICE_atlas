@@ -1,0 +1,125 @@
+# One row per programme item of TRUDEVICE. Read by tools/import_items.py. edition: the year (2015b = the second edition of 2015).
+edition	kind	title	people	source
+2015	session	Opening Session		https://past.date-conference.com/date15/conference/workshop-w10
+2015	talk	TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices	Giorgio Di Natale#71/5847;Ilia Polian#94/4552;Lilian Bossuet#12/6779;Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Keynote Talk 1	Giorgio Di Natale#71/5847	https://past.date-conference.com/date15/conference/workshop-w10
+2015	keynote	The pros and cons of technological dispersion for security: PUF, TRNG and side-channel countermeasures	Jean-Luc Danger#52/4689	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Session 1	Lilian Bossuet#12/6779	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Analysis and utilization of deviations in RO-PUFs under altered FPGA designs	Linus Feiten#64/11439;Tobias Martin#69/4524;Bernd Becker#b/BerndBecker	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Ring Oscillators Analysis for FPGA Security Purposes	Mario Barbareschi#134/1019;Lionel Torres#64/6964;Giorgio Di Natale#71/5847	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Enhanced TERO-PUF design and characterization with FPGA	Cédric Marchand#55/7912-2;Abdelkarim Cherkaoui#74/11156;Lilian Bossuet#12/6779	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Implementing Reliable Mechanisms for IP Protection on Low-End FPGA devices	Mario Barbareschi#134/1019;Antonino Mazzeo#46/20;Pierpaolo Bagnasco#164/0769	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Poster Session 1	Ilia Polian#94/4552	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Functional Locking Modules for Design Protection of Intellectual Property Cores	Brice Colombier#138/3364;Lilian Bossuet#12/6779	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	3D-NoC protection capabilities and threats: The TSV risk	Martha Johanna Sepúlveda#89/8883;Guy Gogniat#96/7029;Marius Strum#99/5732	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Hardware Trojans in TRNGs	Honorio Martín#154/0073;Pedro Peris-Lopez#56/2713;Enrique San Millán#41/1596;Juan E. Tapiador#98/3527;Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Development of a Layout-Level Hardware Obfuscation Tool	Shweta Malik#31/8805;Georg T. Becker#66/8380;Christof Paar#p/ChristofPaar;Wayne P. Burleson#b/WaynePBurleson	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	GET - Program for the Generation and Analysis on Nonlinear Elements	Stjepan Picek#50/10230;Lejla Batina#67/1939	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Why you should care about leading-edge Software Engineering?	Tiziana Margaria#m/TizianaMargaria	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Error detection and correction for lightweight cryptographic algorithms	Francesco Regazzoni#31/1489-1;Andrey Bogdanov#b/AndreyBogdanov;Luca Breveglieri#06/4342;Israel Koren#26/6860	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Fine grain partial reconfiguration for fault emulation and precise LUT modification	Luis Andrés Cardona#330/1345;Bibiana Lorente#;Carles Ferrer#12/9-1	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Session 2	Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Hierarchical Secure DfT	Mafalda Cortez#123/5347;Said Hamdioui#75/4940;Giorgio Di Natale#71/5847;Marie-Lise Flottes#23/6156;Bruno Rouzeyre#75/1130	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Integrated Sensors: A Backdoor for Hardware Trojan Activation	Xuan Thuy Ngo#136/4513;Zakaria Najm#134/7426;Shivam Bhasin#94/7837;Sylvain Guilley#86/2396;Jean-Luc Danger#52/4689	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Keynote Talk 2	Ilia Polian#94/4552	https://past.date-conference.com/date15/conference/workshop-w10
+2015	keynote	Protecting Cryptographic Implementations on Reconfigurable Devices	Tim Güneysu#50/6307	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Session 3	Lilian Bossuet#12/6779	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Towards Generic Countermeasures Against Fault Injection Attacks	Pablo Rauzy#65/9687;Sylvain Guilley#86/2396	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Analysis of laser-induced errors: RTL fault model versus layout locality characteristics	Athanasios Papadimitriou#144/4625;David Hély#41/6112;Vincent Beroulle#51/5772;Paolo Maistri#02/6402;Régis Leveugle#05/2696	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Sensitivity to fault laser injection: a comparison between 28nm bulk and FD-SOI technology	Stephan De Castro#149/9920;Giorgio Di Natale#71/5847	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Dynamic Fault Model for Long Duration Laser-Induced Fault Simulation	Feng Lu#97/6483;Giorgio Di Natale#71/5847;Marie-Lise Flottes#23/6156;Bruno Rouzeyre#75/1130	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Poster Session 2	Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	The Influence of Real-Time Scheduling on Differential Power Analysis Attacks	Ke Jiang#55/6803;Lejla Batina#67/1939;Petru Eles#e/PetruEles;Zebo Peng#p/ZeboPeng	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Exploring RNS in the design of improved RSA implementations	Juvenal Araujo#218/1229;Pedro Miguens Matutino#76/7323;Leonel Sousa#s/LeonelSousa;Ricardo Chaves#39/2903	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	CAESAR and NORX - Developing the Future of Authenticated Encryption	Jean-Philippe Aumasson#65/3314;Philipp Jovanovic#14/11314;Samuel Neves#72/10319	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Power and Electromagnetic Analysis for Online Template Attacks	Margaux Dugardin#133/6527;Louiza Papachristodoulou#152/5274;Zakaria Najm#134/7426;Lejla Batina#67/1939;Jean-Luc Danger#52/4689;Sylvain Guilley#86/2396;Jean-Christophe Courrège#83/7975;Anne-Sophie Rivemale#;Carine Therond#170/3601	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Search Strategy for Fault Injection using Memetic Algorithms	Stjepan Picek#50/10230;Pieter Buzing#34/2704;Lejla Batina#67/1939	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Insights into the Correlation between the Processed Data and its Power Traces	Miryam Haber#;Binyamin Frankel#183/6838;Moshe Avital#149/5058;Itamar Levi#119/4177;Osnat Keren#74/6754;Alexander Fish#97/6182	https://past.date-conference.com/date15/conference/workshop-w10
+2015	poster	Tuning of randomized windows against simple power analysis for scalar multiplication on elliptic curves	Simon Pontié#149/7004;Paolo Maistri#02/6402;Régis Leveugle#05/2696	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Session 4	Giorgio Di Natale#71/5847	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Public Key cryptographic primitive design and protection against fault and power analysis attacks	Apostolos P. Fournaris#83/4622;Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	On the Use of Error Detecting and Correcting Codes to Boost Security in Caches against Side Channel Attacks	Madalin Neagu#50/10032;Salvador Manich#26/2149;Liviu Miclea#60/1548	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	A Side-Channel Attack Against Secret Permutation on an Embedded McEliece Cryptosystem	Tania Richmond#138/3375;Martin Petrvalsky#191/4956;Milos Drutarovský#51/3571	https://past.date-conference.com/date15/conference/workshop-w10
+2015	session	Session 5	Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Investigating TERO for Hardware Trojan Horse Detection	Paris Kitsos#14/1266;Artemios G. Voyiatzis#01/1690	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Insertion and evaluation of Hardware Trojans in Processors	Ioannis Voyiatzis#56/4125;Costas Efstathiou#11/6649;Thanos Milidonis#	https://past.date-conference.com/date15/conference/workshop-w10
+2015	paper	Security of ICs from Hardware Trojans	Georgina Kalogeridou#166/6996;Andrew W. Moore#95/2279-2;Nicolas Sklavos#50/6944;Odysseas G. Koufopavlou#82/2625	https://past.date-conference.com/date15/conference/workshop-w10
+2015	talk	HINT: Holistic Approaches for Integrity of ICT-Systems	Ingrid Verbauwhede#92/16;Dave Singelée#19/44	https://past.date-conference.com/date15/conference/workshop-w10
+2015	panel	Conclusions & Outlook: Round Table	Giorgio Di Natale#71/5847;Ilia Polian#94/4552;Lilian Bossuet#12/6779;Nicolas Sklavos#50/6944	https://past.date-conference.com/date15/conference/workshop-w10
+2015b	keynote	Physical(ly) unclonable functions: dreams and reality	Ingrid Verbauwhede#92/16	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	session	Attacks, evaluation and testing strategies		https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Multi-segment Enhanced Scan-chains for Secure ICs	Mafalda Cortez#123/5347;Said Hamdioui#75/4940;Giorgio Di Natale#71/5847;Marie-Lise Flottes#23/6156;Bruno Rouzeyre#75/1130;Ilia Polian#94/4552	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	JTAG Combined Attacks	Benoit Gonzalvo#192/5943;Eric Bourbao#194/7263;Lilian Bossuet#12/6779;Fabien Majéric#192/5946	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Exploiting Custom Sensors to Leak Secret Keys	Xuan Thuy Ngo#136/4513;Zakaria Najm#134/7426;Shivam Bhasin#94/7837;Debapriya Basu Roy#116/4686;Sylvain Guilley#86/2396;Jean-Luc Danger#52/4689	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Precise Laser Fault injections into 90 nm and 45 nm SRAM-cells	Bodo Selmke#177/5770;Stefan Brummer#177/5879;Johann Heyszl#82/9413;Georg Sigl#89/4621	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	keynote	Security trends in mobile solutions	Marc Witteman#167/3164	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	session	Secure hardware design		https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Pushing the Limits: Ultra-Lightweight AES on Reconfigurable Hardware	Pascal Sasdrich#144/2489;Tim Güneysu#50/6307	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Zero Bit-Error-Rate Weak PUF based on Spin-Transfer-Torque MRAM Memories	Elena Ioana Vatajelu#93/8337;Giorgio Di Natale#71/5847;Paolo Prinetto#60/3110	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	Binary Edwards Curve Design Strategy for Efficient and Power Attack Resistant Architectures	Apostolos P. Fournaris#83/4622;Nicolas Sklavos#50/6944	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	paper	SEcube: The most advanced, Open Source Security Platform in a Single Chip	Antonio Varriale#99/8176;Elena Ioana Vatajelu#93/8337;Giorgio Di Natale#71/5847;Paolo Prinetto#60/3110;Tiziana Margaria#m/TizianaMargaria	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	session	Posters		https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	poster	Modeling and Analyzing Bistable Ring Based PUFs	Robert Hesselbarth#147/2144;Salvador Manich#26/2149;Georg Sigl#89/4621	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	poster	High Performance FPGA Fault Injection Platform	Anton Biasizzo#42/2945;Franc Novak#20/1194;Gašper Kojek#250/5064	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	poster	Protecting Multilevel Memories from Fault Attacks Using Robust Codes	Yaara Neumeier#120/3243;Osnat Keren#74/6754	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	poster	Masked Implementations: The Last Mile	Kostas Papagiannopoulos#148/6918	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2015b	poster	Design of the Secure Execution PUF-based Processor (SEPP)	Stephan Kleber#161/5354;Florian Unterstein#165/8330;Matthias Matousek#165/8342;Frank Kargl#46/306;Frank Slomka#60/4647;Matthias Hiller#118/1329	https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf
+2016	session	Opening Session		https://past.date-conference.com/date16/conference/workshop-w01
+2016	talk	TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices	Giorgio Di Natale#71/5847;Ilia Polian#94/4552;Francesco Regazzoni#31/1489-1;Nicolas Sklavos#50/6944	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Keynote Talk 1	Ilia Polian#94/4552	https://past.date-conference.com/date16/conference/workshop-w01
+2016	keynote	On the need for side-channel protection for IoT devices	Elke De Mulder#40/2773	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Session 1	Tim Güneysu#50/6307	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Assessment of the laser-induced fault model towards continuous CMOS technology shrinkage	Jean-Max Dutertre#91/7973;Philippe Candelier#40/8518;Clément Champeix#167/5121;Stephan De Castro#149/9920;Giorgio Di Natale#71/5847;Marie-Lise Flottes#23/6156;Marc Lacruche#167/4964;Mathieu Lisart#14/597;Jean-Baptiste Rigaud#04/2272;Cyril Roscian#133/5039;Bruno Rouzeyre#75/1130;Alexandre Sarafianos#119/8421	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Reliability Model of TMR System Considering Transient Faults	Martin Danhel#135/7839;Filip Štěpánek#135/7906;Hana Kubátová#60/3947	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Scan Chain Encryption for the Test, Diagnosis and Debug of Secure Circuits	Giorgio Di Natale#71/5847;Marie-Lise Flottes#23/6156;Bruno Rouzeyre#75/1130;Paolo Prinetto#60/3110;Marco Restifo#199/0805	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Evolutionary Algorithms and the Design of S-boxes for Energy Efficient Ciphers	Stjepan Picek#50/10230;Bohan Yang#142/1681-1;Vladimir Rožić#94/7786;Nele Mentens#23/3870;Ingrid Verbauwhede#92/16	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Poster Session 1	Nicolas Sklavos#50/6944	https://past.date-conference.com/date16/conference/workshop-w01
+2016	poster	A 16-bit FPGA processor for pi-Cipher	Mohamed El-Hadedy#03/7947;Hristina Mihajloska#131/5134;Danilo Gligoroski#66/1157;Kevin Skadron#s/KevinSkadron	https://past.date-conference.com/date16/conference/workshop-w01
+2016	poster	Cyber Attack/Defense Algorithms Based on Data Hiding in Compressed Video Stream	Yaron Amsalem#;Ofer Hadar#81/1084	https://past.date-conference.com/date16/conference/workshop-w01
+2016	poster	Characterization of high-speed Q-RNG using CMOS photon counting detectors	Emna Amri#187/1257;Samuel Burri#83/7854;Yacine Felk#187/1143;Francesco Regazzoni#31/1489-1;Damien Stucki#142/0193;Siddharth Sinha#255/7314;Edoardo Charbon#c/ECharbon;Hugo Zbinden#30/2553	https://past.date-conference.com/date16/conference/workshop-w01
+2016	poster	Protecting FPGA targets in hostile environment: A proposition for kill-switch in FPGA	Debapriya Basu Roy#116/4686;Shivam Bhasin#94/7837;Jean-Luc Danger#52/4689;Debdeep Mukhopadhyay#85/3079;Sylvain Guilley#86/2396	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Session 2	Stjepan Picek#50/10230	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Utilizing Intrinsic Delay Variability in Complex Digital Circuits for Defining PUF Behavior	Matthias Sauer#74/1145-2;Linus Feiten#64/11439;Bernd Becker#b/BerndBecker;Ulrich Rührmair#50/7968;Ilia Polian#94/4552	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Key reconciliation protocol application to error correction in silicon PUF responses	Brice Colombier#138/3364;Lilian Bossuet#12/6779;David Hély#41/6112	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	On metrics to quantify the inter-device uniqueness of Physically Unclonable Functions	Linus Feiten#64/11439;Matthias Sauer#74/1145-2;Bernd Becker#b/BerndBecker	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	TOTAL: TRNG On-the-fly Testing for Attack detection using Lightweight hardware	Bohan Yang#142/1681-1;Vladimir Rožić#94/7786;Nele Mentens#23/3870;Wim Dehaene#56/5450;Ingrid Verbauwhede#92/16	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	STT-MTJ-Based True Random Number Generator	Elena Ioana Vatajelu#93/8337;Giorgio Di Natale#71/5847;Paolo Prinetto#60/3110	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Keynote Talk 2	Giorgio Di Natale#71/5847	https://past.date-conference.com/date16/conference/workshop-w01
+2016	keynote	Implant security: The new deep end	Christos Strydis#23/1111	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Session 3	Nele Mentens#23/3870	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Malicious hardware logic detection based on combinatorial testing	Paris Kitsos#14/1266;Dimitris E. Simos#30/520;Kyriakos Stefanidis#32/8602;Artemios G. Voyiatzis#01/1690	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Duplication-based Concurrent Detection of Hardware Trojans in Integrated Circuits	Palanichamy Manikandan#38/6869;Papa-Sidy Ba#150/6718;Sophie Dupuis#24/4466;Marie-Lise Flottes#23/6156;Giorgio Di Natale#71/5847;Bruno Rouzeyre#75/1130	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Low-Overhead Hardware Trojan insertion in Cryptographic ICs	Ioannis Voyiatzis#56/4125;P. Kyrkos#164/0785;Thanos Milidonis#;Costas Efstathiou#11/6649	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Session 4	Nicolas Sklavos#50/6944	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Automatic Side-Channel Leakage Mitigation at the Micro-Architecture Level	Hermann Seuschek#72/8192	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Design and implementation of a waveform-matching based triggering system	Arthur Beckers#183/5101;Josep Balasch#39/8189;Benedikt Gierlichs#53/2144;Ingrid Verbauwhede#92/16	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	GliFreD: Glitch-Free Duplication Towards Power-Equalized Circuits on FPGAs	Alexander Wild#131/3329;Amir Moradi#38/3348;Tim Güneysu#50/6307	https://past.date-conference.com/date16/conference/workshop-w01
+2016	session	Session 5		https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Extending Remote Attestation for Hardware Reconfigurable Trusted Platforms	Domenico Amelino#187/9950;Mario Barbareschi#134/1019;Alessandro Cilardo#18/2951;Antonino Mazzeo#46/20	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	AndTrojanID? Android Trojans Identification Using Dynamic Feature	Jelena Milosevic#128/5872;Alberto Ferrante#25/4649;Miroslaw Malek#m/MiroslawMalek	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	Study of Security-Awareness in Cyber-Physical Internet of Things	Viacheslav Izosimov#59/4837;Martin Törngren#95/1411	https://past.date-conference.com/date16/conference/workshop-w01
+2016	paper	An FPGA Based Third-Party Intellectual Property Isolation Mechanism	Mario Barbareschi#134/1019;Salvatore Miranda#15/2576;Antonino Mazzeo#46/20	https://past.date-conference.com/date16/conference/workshop-w01
+2018	session	Session 1: Physical attacks		https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Automatic Application of Side Channel Countermeasures: History and Perspectives	Francesco Regazzoni#31/1489-1	https://past.date-conference.com/date18/conference/workshop-w05
+2018	session	Poster Session 1		https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	Dummy rounds side-channel attack protection of round-based encryption algorithms	Stanislav Jeřábek#228/2403;Jan Schmidt#43/5882;Martin Novotný#70/1524	https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	A New Metric for the Side-Channel Vulnerability Evaluation?	Jan Bělohoubek#170/0563;Petr Fišer#52/1533;Jan Schmidt#43/5882	https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	Influence of Fault-Tolerance Techniques on Power-Analysis Resistance of AES implemented in FPGA	Vojtěch Miškovský#201/1856;Hana Kubátová#60/3947;Martin Novotný#70/1524	https://past.date-conference.com/date18/conference/workshop-w05
+2018	session	Session 2: Active attacks and systems integrity		https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	A Hybrid Approach for Ensuring the Security of Hardware Control Systems	Maha Naceur#251/4322;Ulrich Kühne#91/6876;Jean-Luc Danger#52/4689	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	On Security Metrics for Evaluating Fault-injection Countermeasures	Maël Gay#207/3960;Batya Karp#206/2311;Osnat Keren#74/6754;Ilia Polian#94/4552	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	SCA & Glitch Rogue: An Accurate Side Channel Analysis and Glitch Attack Evaluation Platform for Embedded Systems	Athanasios Papadimitriou#144/4625;David Hély#41/6112	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Nonlinear Codes for Control Flow Checking	Giorgio Di Natale#71/5847;Osnat Keren#74/6754	https://past.date-conference.com/date18/conference/workshop-w05
+2018	session	Session 3: Design and test of secure hardware		https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Does stream cipher-based scan chains encryption really prevent scan attacks?	Mathieu Da Silva#202/8413;Marie-Lise Flottes#23/6156;Giorgio Di Natale#71/5847;Bruno Rouzeyre#75/1130	https://past.date-conference.com/date18/conference/workshop-w05
+2018	session	Poster Session 2		https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	Dynamic reconfiguration used for side channel attacks protection of various encryption algorithms	Jan Brejník#251/4318;Stanislav Jeřábek#228/2403;Martin Novotný#70/1524	https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	Xilinx 7-Series FPGA Based Evaluation Platform for Physically Unclonable Function	Matěj Bartík#177/7787	https://past.date-conference.com/date18/conference/workshop-w05
+2018	poster	Design and Implementation of a Security Processor for Satellite Communication Systems	Stavroula Zouzoula#304/8748;Nicolas Sklavos#50/6944;Apostolos P. Fournaris#83/4622	https://past.date-conference.com/date18/conference/workshop-w05
+2018	session	Session 4: Hardware circuit security		https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Using Convolutional Codes for Key Extraction in SRAM Physical Unclonable Functions	Sven Müelich#149/2696;Sven Puchinger#149/2423;Martin Bossert#13/5672	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Towards Inter-Vendor Compatibility of TRNGs for FPGAs	Miloš Grujić#200/9755;Bohan Yang#142/1681-1;Vladimir Rožić#94/7786;Ingrid Verbauwhede#92/16	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Two Methods of the Clock Jitter Measurement Aimed at Embedded TRNG testing	Oto Petura#186/8765;Marek Laban#206/9167;Elie Noumon Allini#218/1138;Viktor Fischer#59/2926	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Random Bit Generation Based on The Association of Serial CBRAM Devices	Daniel Arumí#39/4009;Salvador Manich#26/2149;Rosa Rodríguez-Montañés#37/4164	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Hardware Trojan Detection and Obfuscation based on Approximate Circuits	Honorio Martín#154/0073;Giorgio Di Natale#71/5847;Sophie Dupuis#24/4466;Luis Entrena#e/LuisEntrena	https://past.date-conference.com/date18/conference/workshop-w05
+2018	paper	Using different LUT paths to increase area efficiency of RO-PUFs on Altera FPGAs	Linus Feiten#64/11439;Karsten Scheibler#64/10257;Bernd Becker#b/BerndBecker;Matthias Sauer#74/1145-2	https://past.date-conference.com/date18/conference/workshop-w05

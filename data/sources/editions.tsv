@@ -1,0 +1,8 @@
+# One row per edition of TRUDEVICE. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2013	1	ets	May 30-31, 2013	Avignon, France	
+2	2015		date	March 13, 2015	Grenoble, France	https://past.date-conference.com/date15/conference/workshop-w10
+3	2015		ches	September 17, 2015	Saint-Malo, France	
+4	2016		date	March 18, 2016	Dresden, Germany	
+5	2016			November 14-16, 2016	Barcelona, Spain	
+6	2018		date	March 23, 2018	Dresden, Germany	

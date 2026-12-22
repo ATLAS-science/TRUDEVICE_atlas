@@ -1,0 +1,21 @@
+# TRUDEVICE 2015, held with CHES 2015
+# source: https://www.cryptoexperts.com/ches2015/pdf/TRUDEVICE_programv8.pdf (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@keynote Physical(ly) unclonable functions: dreams and reality | Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+@session Attacks, evaluation and testing strategies | 
+Multi-segment Enhanced Scan-chains for Secure ICs | Mafalda Cortez {Mafalda Cortez Dblpbcdxfdeh}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}; Ilia Polian {Ilia Polian Dblpjexeffc}
+JTAG Combined Attacks | Benoit Gonzalvo {Benoit Gonzalvo Dblpbjcxfjed}; Eric Bourbao {Eric Bourbao Dblpbjexhcgd}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; Fabien Majéric {Fabien Majéric Dblpbjcxfjeg}
+Exploiting Custom Sensors to Leak Secret Keys | Xuan Thuy Ngo {Xuan Thuy Ngo Dblpbdgxefbd}; Zakaria Najm {Zakaria Najm Dblpbdexhecg}; Shivam Bhasin {Shivam Bhasin Dblpjexhidh}; Debapriya Basu Roy {Debapriya Basu Roy Dblpbbgxegig}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+Precise Laser Fault injections into 90 nm and 45 nm SRAM-cells | Bodo Selmke {Bodo Selmke Dblpbhhxfhha}; Stefan Brummer {Stefan Brummer Dblpbhhxfihj}; Johann Heyszl {Johann Heyszl Dblpicxjebd}; Georg Sigl {Georg Sigl Dblpijxegcb}
+@keynote Security trends in mobile solutions | Marc Witteman {Marc Witteman Dblpbghxdbge}
+@session Secure hardware design | 
+Pushing the Limits: Ultra-Lightweight AES on Reconfigurable Hardware | Pascal Sasdrich {Pascal Sasdrich Dblpbeexceij}; Tim Güneysu {Tim Güneysu Dblpfaxgdah}
+Zero Bit-Error-Rate Weak PUF based on Spin-Transfer-Torque MRAM Memories | Elena Ioana Vatajelu {Elena Ioana Vatajelu Dblpjdxiddh}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}
+Binary Edwards Curve Design Strategy for Efficient and Power Attack Resistant Architectures | Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+SEcube: The most advanced, Open Source Security Platform in a Single Chip | Antonio Varriale {Antonio Varriale Dblpjjxibhg}; Elena Ioana Vatajelu {Elena Ioana Vatajelu Dblpjdxiddh}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}; Tiziana Margaria {Tiziana Margaria Dblpmxtizianamargaria}
+@session Posters | 
+@poster Modeling and Analyzing Bistable Ring Based PUFs | Robert Hesselbarth {Robert Hesselbarth Dblpbehxcbee}; Salvador Manich {Salvador Manich Dblpcgxcbej}; Georg Sigl {Georg Sigl Dblpijxegcb}
+@poster High Performance FPGA Fault Injection Platform | Anton Biasizzo {Anton Biasizzo Dblpecxcjef}; Franc Novak {Franc Novak Dblpcaxbbje}; Gašper Kojek {Gašper Kojek Dblpcfaxfage}
+@poster Protecting Multilevel Memories from Fault Attacks Using Robust Codes | Yaara Neumeier {Yaara Neumeier Dblpbcaxdced}; Osnat Keren {Osnat Keren Dblphexghfe}
+@poster Masked Implementations: The Last Mile | Kostas Papagiannopoulos {Kostas Papagiannopoulos Dblpbeixgjbi}
+@poster Design of the Secure Execution PUF-based Processor (SEPP) | Stephan Kleber {Stephan Kleber Dblpbgbxfdfe}; Florian Unterstein {Florian Unterstein Dblpbgfxidda}; Matthias Matousek {Matthias Matousek Dblpbgfxidec}; Frank Kargl {Frank Kargl Dblpegxdag}; Frank Slomka {Frank Slomka Dblpgaxegeh}; Matthias Hiller {Matthias Hiller Dblpbbixbdcj}

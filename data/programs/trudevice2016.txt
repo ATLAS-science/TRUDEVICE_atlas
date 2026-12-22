@@ -1,0 +1,38 @@
+# TRUDEVICE 2016, held with DATE 2016
+# source: https://past.date-conference.com/date16/conference/workshop-w01 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Opening Session | 
+@talk TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Ilia Polian {Ilia Polian Dblpjexeffc}; Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+@session Keynote Talk 1 | Ilia Polian {Ilia Polian Dblpjexeffc}
+@keynote On the need for side-channel protection for IoT devices | Elke De Mulder {Elke De Mulder Dblpeaxchhd}
+@session Session 1 | Tim Güneysu {Tim Güneysu Dblpfaxgdah}
+Assessment of the laser-induced fault model towards continuous CMOS technology shrinkage | Jean-Max Dutertre {Jean-Max Dutertre Dblpjbxhjhd}; Philippe Candelier {Philippe Candelier Dblpeaxifbi}; Clément Champeix {Clément Champeix Dblpbghxfbcb}; Stephan De Castro {Stephan De Castro Dblpbejxjjca}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Marc Lacruche {Marc Lacruche Dblpbghxejge}; Mathieu Lisart {Mathieu Lisart Dblpbexfjh}; Jean-Baptiste Rigaud {Jean-Baptiste Rigaud Dblpaexcchc}; Cyril Roscian {Cyril Roscian Dblpbddxfadj}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}; Alexandre Sarafianos {Alexandre Sarafianos Dblpbbjxiecb}
+Reliability Model of TMR System Considering Transient Faults | Martin Danhel {Martin Danhel Dblpbdfxhidj}; Filip Štěpánek {Filip Štěpánek Dblpbdfxhjag}; Hana Kubátová {Hana Kubátová Dblpgaxdjeh}
+Scan Chain Encryption for the Test, Diagnosis and Debug of Secure Circuits | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}; Marco Restifo {Marco Restifo Dblpbjjxaiaf}
+Evolutionary Algorithms and the Design of S-boxes for Energy Efficient Ciphers | Stjepan Picek {Stjepan Picek Dblpfaxbacda}; Bohan Yang {Bohan Yang Dblpbecxbgibyb}; Vladimir Rožić {Vladimir Rožić Dblpjexhhig}; Nele Mentens {Nele Mentens Dblpcdxdiha}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+@session Poster Session 1 | Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+@poster A 16-bit FPGA processor for pi-Cipher | Mohamed El-Hadedy {Mohamed El-Hadedy Dblpadxhjeh}; Hristina Mihajloska {Hristina Mihajloska Dblpbdbxfbde}; Danilo Gligoroski {Danilo Gligoroski Dblpggxbbfh}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+@poster Cyber Attack/Defense Algorithms Based on Data Hiding in Compressed Video Stream | Yaron Amsalem; Ofer Hadar {Ofer Hadar Dblpibxbaie}
+@poster Characterization of high-speed Q-RNG using CMOS photon counting detectors | Emna Amri {Emna Amri Dblpbihxbcfh}; Samuel Burri {Samuel Burri Dblpidxhife}; Yacine Felk {Yacine Felk Dblpbihxbbed}; Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}; Damien Stucki {Damien Stucki Dblpbecxabjd}; Siddharth Sinha {Siddharth Sinha Dblpcffxhdbe}; Edoardo Charbon {Edoardo Charbon Dblpcxecharbon}; Hugo Zbinden {Hugo Zbinden Dblpdaxcffd}
+@poster Protecting FPGA targets in hostile environment: A proposition for kill-switch in FPGA | Debapriya Basu Roy {Debapriya Basu Roy Dblpbbgxegig}; Shivam Bhasin {Shivam Bhasin Dblpjexhidh}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Debdeep Mukhopadhyay {Debdeep Mukhopadhyay Dblpifxdahj}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}
+@session Session 2 | Stjepan Picek {Stjepan Picek Dblpfaxbacda}
+Utilizing Intrinsic Delay Variability in Complex Digital Circuits for Defining PUF Behavior | Matthias Sauer {Matthias Sauer Dblphexbbefyc}; Linus Feiten {Linus Feiten Dblpgexbbedj}; Bernd Becker {Bernd Becker Dblpbxberndbecker}; Ulrich Rührmair {Ulrich Rührmair Dblpfaxhjgi}; Ilia Polian {Ilia Polian Dblpjexeffc}
+Key reconciliation protocol application to error correction in silicon PUF responses | Brice Colombier {Brice Colombier Dblpbdixddge}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; David Hély {David Hély Dblpebxgbbc}
+On metrics to quantify the inter-device uniqueness of Physically Unclonable Functions | Linus Feiten {Linus Feiten Dblpgexbbedj}; Matthias Sauer {Matthias Sauer Dblphexbbefyc}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+TOTAL: TRNG On-the-fly Testing for Attack detection using Lightweight hardware | Bohan Yang {Bohan Yang Dblpbecxbgibyb}; Vladimir Rožić {Vladimir Rožić Dblpjexhhig}; Nele Mentens {Nele Mentens Dblpcdxdiha}; Wim Dehaene {Wim Dehaene Dblpfgxfefa}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+STT-MTJ-Based True Random Number Generator | Elena Ioana Vatajelu {Elena Ioana Vatajelu Dblpjdxiddh}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}
+@session Keynote Talk 2 | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+@keynote Implant security: The new deep end | Christos Strydis {Christos Strydis Dblpcdxbbbb}
+@session Session 3 | Nele Mentens {Nele Mentens Dblpcdxdiha}
+Malicious hardware logic detection based on combinatorial testing | Paris Kitsos {Paris Kitsos Dblpbexbcgg}; Dimitris E. Simos {Dimitris E. Simos Dblpdaxfca}; Kyriakos Stefanidis {Kyriakos Stefanidis Dblpdcxigac}; Artemios G. Voyiatzis {Artemios G. Voyiatzis Dblpabxbgja}
+Duplication-based Concurrent Detection of Hardware Trojans in Integrated Circuits | Palanichamy Manikandan {Palanichamy Manikandan Dblpdixgigj}; Papa-Sidy Ba {Papa-Sidy Ba Dblpbfaxghbi}; Sophie Dupuis {Sophie Dupuis Dblpcexeegg}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}
+Low-Overhead Hardware Trojan insertion in Cryptographic ICs | Ioannis Voyiatzis {Ioannis Voyiatzis Dblpfgxebcf}; P. Kyrkos {P. Kyrkos Dblpbgexahif}; Thanos Milidonis; Costas Efstathiou {Costas Efstathiou Dblpbbxggej}
+@session Session 4 | Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+Automatic Side-Channel Leakage Mitigation at the Micro-Architecture Level | Hermann Seuschek {Hermann Seuschek Dblphcxibjc}
+Design and implementation of a waveform-matching based triggering system | Arthur Beckers {Arthur Beckers Dblpbidxfbab}; Josep Balasch {Josep Balasch Dblpdjxibij}; Benedikt Gierlichs {Benedikt Gierlichs Dblpfdxcbee}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+GliFreD: Glitch-Free Duplication Towards Power-Equalized Circuits on FPGAs | Alexander Wild {Alexander Wild Dblpbdbxddcj}; Amir Moradi {Amir Moradi Dblpdixddei}; Tim Güneysu {Tim Güneysu Dblpfaxgdah}
+@session Session 5 | 
+Extending Remote Attestation for Hardware Reconfigurable Trusted Platforms | Domenico Amelino {Domenico Amelino Dblpbihxjjfa}; Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Alessandro Cilardo {Alessandro Cilardo Dblpbixcjfb}; Antonino Mazzeo {Antonino Mazzeo Dblpegxca}
+AndTrojanID? Android Trojans Identification Using Dynamic Feature | Jelena Milosevic {Jelena Milosevic Dblpbcixfihc}; Alberto Ferrante {Alberto Ferrante Dblpcfxegej}; Miroslaw Malek {Miroslaw Malek Dblpmxmiroslawmalek}
+Study of Security-Awareness in Cyber-Physical Internet of Things | Viacheslav Izosimov {Viacheslav Izosimov Dblpfjxeidh}; Martin Törngren {Martin Törngren Dblpjfxbebb}
+An FPGA Based Third-Party Intellectual Property Isolation Mechanism | Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Salvatore Miranda {Salvatore Miranda Dblpbfxcfhg}; Antonino Mazzeo {Antonino Mazzeo Dblpegxca}
