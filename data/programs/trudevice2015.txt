@@ -1,0 +1,49 @@
+# TRUDEVICE 2015, held with DATE 2015
+# source: https://past.date-conference.com/date15/conference/workshop-w10 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Opening Session | 
+@talk TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Ilia Polian {Ilia Polian Dblpjexeffc}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+@session Keynote Talk 1 | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+@keynote The pros and cons of technological dispersion for security: PUF, TRNG and side-channel countermeasures | Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+@session Session 1 | Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}
+Analysis and utilization of deviations in RO-PUFs under altered FPGA designs | Linus Feiten {Linus Feiten Dblpgexbbedj}; Tobias Martin {Tobias Martin Dblpgjxefce}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Ring Oscillators Analysis for FPGA Security Purposes | Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Lionel Torres {Lionel Torres Dblpgexgjge}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+Enhanced TERO-PUF design and characterization with FPGA | Cédric Marchand {Cédric Marchand Dblpffxhjbcyc}; Abdelkarim Cherkaoui {Abdelkarim Cherkaoui Dblphexbbbfg}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}
+Implementing Reliable Mechanisms for IP Protection on Low-End FPGA devices | Mario Barbareschi {Mario Barbareschi Dblpbdexbabj}; Antonino Mazzeo {Antonino Mazzeo Dblpegxca}; Pierpaolo Bagnasco {Pierpaolo Bagnasco Dblpbgexahgj}
+@session Poster Session 1 | Ilia Polian {Ilia Polian Dblpjexeffc}
+@poster Functional Locking Modules for Design Protection of Intellectual Property Cores | Brice Colombier {Brice Colombier Dblpbdixddge}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}
+@poster 3D-NoC protection capabilities and threats: The TSV risk | Martha Johanna Sepúlveda {Martha Johanna Sepúlveda Dblpijxiiid}; Guy Gogniat {Guy Gogniat Dblpjgxhacj}; Marius Strum {Marius Strum Dblpjjxfhdc}
+@poster Hardware Trojans in TRNGs | Honorio Martín {Honorio Martín Dblpbfexaahd}; Pedro Peris-Lopez {Pedro Peris-Lopez Dblpfgxchbd}; Enrique San Millán {Enrique San Millán Dblpebxbfjg}; Juan E. Tapiador {Juan E. Tapiador Dblpjixdfch}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+@poster Development of a Layout-Level Hardware Obfuscation Tool | Shweta Malik {Shweta Malik Dblpdbxiiaf}; Georg T. Becker {Georg T. Becker Dblpggxidia}; Christof Paar {Christof Paar Dblppxchristofpaar}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+@poster GET - Program for the Generation and Analysis on Nonlinear Elements | Stjepan Picek {Stjepan Picek Dblpfaxbacda}; Lejla Batina {Lejla Batina Dblpghxbjdj}
+@poster Why you should care about leading-edge Software Engineering? | Tiziana Margaria {Tiziana Margaria Dblpmxtizianamargaria}
+@poster Error detection and correction for lightweight cryptographic algorithms | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}; Andrey Bogdanov {Andrey Bogdanov Dblpbxandreybogdanov}; Luca Breveglieri {Luca Breveglieri Dblpagxedec}; Israel Koren {Israel Koren Dblpcgxgiga}
+@poster Fine grain partial reconfiguration for fault emulation and precise LUT modification | Luis Andrés Cardona {Luis Andrés Cardona Dblpddaxbdef}; Bibiana Lorente; Carles Ferrer {Carles Ferrer Dblpbcxjyb}
+@session Session 2 | Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+Hierarchical Secure DfT | Mafalda Cortez {Mafalda Cortez Dblpbcdxfdeh}; Said Hamdioui {Said Hamdioui Dblphfxejea}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}
+Integrated Sensors: A Backdoor for Hardware Trojan Activation | Xuan Thuy Ngo {Xuan Thuy Ngo Dblpbdgxefbd}; Zakaria Najm {Zakaria Najm Dblpbdexhecg}; Shivam Bhasin {Shivam Bhasin Dblpjexhidh}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+@session Keynote Talk 2 | Ilia Polian {Ilia Polian Dblpjexeffc}
+@keynote Protecting Cryptographic Implementations on Reconfigurable Devices | Tim Güneysu {Tim Güneysu Dblpfaxgdah}
+@session Session 3 | Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}
+Towards Generic Countermeasures Against Fault Injection Attacks | Pablo Rauzy {Pablo Rauzy Dblpgfxjgih}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}
+Analysis of laser-induced errors: RTL fault model versus layout locality characteristics | Athanasios Papadimitriou {Athanasios Papadimitriou Dblpbeexegcf}; David Hély {David Hély Dblpebxgbbc}; Vincent Beroulle {Vincent Beroulle Dblpfbxfhhc}; Paolo Maistri {Paolo Maistri Dblpacxgeac}; Régis Leveugle {Régis Leveugle Dblpafxcgjg}
+Sensitivity to fault laser injection: a comparison between 28nm bulk and FD-SOI technology | Stephan De Castro {Stephan De Castro Dblpbejxjjca}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+Dynamic Fault Model for Long Duration Laser-Induced Fault Simulation | Feng Lu {Feng Lu Dblpjhxgeid}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}
+@session Poster Session 2 | Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+@poster The Influence of Real-Time Scheduling on Differential Power Analysis Attacks | Ke Jiang {Ke Jiang Dblpffxgiad}; Lejla Batina {Lejla Batina Dblpghxbjdj}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+@poster Exploring RNS in the design of improved RSA implementations | Juvenal Araujo {Juvenal Araujo Dblpcbixbccj}; Pedro Miguens Matutino {Pedro Miguens Matutino Dblphgxhdcd}; Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}; Ricardo Chaves {Ricardo Chaves Dblpdjxcjad}
+@poster CAESAR and NORX - Developing the Future of Authenticated Encryption | Jean-Philippe Aumasson {Jean-Philippe Aumasson Dblpgfxddbe}; Philipp Jovanovic {Philipp Jovanovic Dblpbexbbdbe}; Samuel Neves {Samuel Neves Dblphcxbadbj}
+@poster Power and Electromagnetic Analysis for Online Template Attacks | Margaux Dugardin {Margaux Dugardin Dblpbddxgfch}; Louiza Papachristodoulou {Louiza Papachristodoulou Dblpbfcxfche}; Zakaria Najm {Zakaria Najm Dblpbdexhecg}; Lejla Batina {Lejla Batina Dblpghxbjdj}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}; Jean-Christophe Courrège {Jean-Christophe Courrège Dblpidxhjhf}; Anne-Sophie Rivemale; Carine Therond {Carine Therond Dblpbhaxdgab}
+@poster Search Strategy for Fault Injection using Memetic Algorithms | Stjepan Picek {Stjepan Picek Dblpfaxbacda}; Pieter Buzing {Pieter Buzing Dblpdexchae}; Lejla Batina {Lejla Batina Dblpghxbjdj}
+@poster Insights into the Correlation between the Processed Data and its Power Traces | Miryam Haber; Binyamin Frankel {Binyamin Frankel Dblpbidxgidi}; Moshe Avital {Moshe Avital Dblpbejxfafi}; Itamar Levi {Itamar Levi Dblpbbjxebhh}; Osnat Keren {Osnat Keren Dblphexghfe}; Alexander Fish {Alexander Fish Dblpjhxgbic}
+@poster Tuning of randomized windows against simple power analysis for scalar multiplication on elliptic curves | Simon Pontié {Simon Pontié Dblpbejxhaae}; Paolo Maistri {Paolo Maistri Dblpacxgeac}; Régis Leveugle {Régis Leveugle Dblpafxcgjg}
+@session Session 4 | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}
+Public Key cryptographic primitive design and protection against fault and power analysis attacks | Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+On the Use of Error Detecting and Correcting Codes to Boost Security in Caches against Side Channel Attacks | Madalin Neagu {Madalin Neagu Dblpfaxbaadc}; Salvador Manich {Salvador Manich Dblpcgxcbej}; Liviu Miclea {Liviu Miclea Dblpgaxbfei}
+A Side-Channel Attack Against Secret Permutation on an Embedded McEliece Cryptosystem | Tania Richmond {Tania Richmond Dblpbdixddhf}; Martin Petrvalsky {Martin Petrvalsky Dblpbjbxejfg}; Milos Drutarovský {Milos Drutarovský Dblpfbxdfhb}
+@session Session 5 | Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+Investigating TERO for Hardware Trojan Horse Detection | Paris Kitsos {Paris Kitsos Dblpbexbcgg}; Artemios G. Voyiatzis {Artemios G. Voyiatzis Dblpabxbgja}
+Insertion and evaluation of Hardware Trojans in Processors | Ioannis Voyiatzis {Ioannis Voyiatzis Dblpfgxebcf}; Costas Efstathiou {Costas Efstathiou Dblpbbxggej}; Thanos Milidonis
+Security of ICs from Hardware Trojans | Georgina Kalogeridou {Georgina Kalogeridou Dblpbggxgjjg}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyc}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}; Odysseas G. Koufopavlou {Odysseas G. Koufopavlou Dblpicxcgcf}
+@talk HINT: Holistic Approaches for Integrity of ICT-Systems | Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}; Dave Singelée {Dave Singelée Dblpbjxee}
+@panel Conclusions & Outlook: Round Table | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Ilia Polian {Ilia Polian Dblpjexeffc}; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}

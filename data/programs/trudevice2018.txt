@@ -1,0 +1,27 @@
+# TRUDEVICE 2018, held with DATE 2018
+# source: https://past.date-conference.com/date18/conference/workshop-w05 (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Session 1: Physical attacks | 
+Automatic Application of Side Channel Countermeasures: History and Perspectives | Francesco Regazzoni {Francesco Regazzoni Dblpdbxbeijyb}
+@session Poster Session 1 | 
+@poster Dummy rounds side-channel attack protection of round-based encryption algorithms | Stanislav Jeřábek {Stanislav Jeřábek Dblpccixcead}; Jan Schmidt {Jan Schmidt Dblpedxfiic}; Martin Novotný {Martin Novotný Dblphaxbfce}
+@poster A New Metric for the Side-Channel Vulnerability Evaluation? | Jan Bělohoubek {Jan Bělohoubek Dblpbhaxafgd}; Petr Fišer {Petr Fišer Dblpfcxbfdd}; Jan Schmidt {Jan Schmidt Dblpedxfiic}
+@poster Influence of Fault-Tolerance Techniques on Power-Analysis Resistance of AES implemented in FPGA | Vojtěch Miškovský {Vojtěch Miškovský Dblpcabxbifg}; Hana Kubátová {Hana Kubátová Dblpgaxdjeh}; Martin Novotný {Martin Novotný Dblphaxbfce}
+@session Session 2: Active attacks and systems integrity | 
+A Hybrid Approach for Ensuring the Security of Hardware Control Systems | Maha Naceur {Maha Naceur Dblpcfbxedcc}; Ulrich Kühne {Ulrich Kühne Dblpjbxgihg}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}
+On Security Metrics for Evaluating Fault-injection Countermeasures | Maël Gay {Maël Gay Dblpcahxdjga}; Batya Karp {Batya Karp Dblpcagxcdbb}; Osnat Keren {Osnat Keren Dblphexghfe}; Ilia Polian {Ilia Polian Dblpjexeffc}
+SCA & Glitch Rogue: An Accurate Side Channel Analysis and Glitch Attack Evaluation Platform for Embedded Systems | Athanasios Papadimitriou {Athanasios Papadimitriou Dblpbeexegcf}; David Hély {David Hély Dblpebxgbbc}
+Nonlinear Codes for Control Flow Checking | Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Osnat Keren {Osnat Keren Dblphexghfe}
+@session Session 3: Design and test of secure hardware | 
+Does stream cipher-based scan chains encryption really prevent scan attacks? | Mathieu Da Silva {Mathieu Da Silva Dblpcacxiebd}; Marie-Lise Flottes {Marie-Lise Flottes Dblpcdxgbfg}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Bruno Rouzeyre {Bruno Rouzeyre Dblphfxbbda}
+@session Poster Session 2 | 
+@poster Dynamic reconfiguration used for side channel attacks protection of various encryption algorithms | Jan Brejník {Jan Brejník Dblpcfbxedbi}; Stanislav Jeřábek {Stanislav Jeřábek Dblpccixcead}; Martin Novotný {Martin Novotný Dblphaxbfce}
+@poster Xilinx 7-Series FPGA Based Evaluation Platform for Physically Unclonable Function | Matěj Bartík {Matěj Bartík Dblpbhhxhhih}
+@poster Design and Implementation of a Security Processor for Satellite Communication Systems | Stavroula Zouzoula {Stavroula Zouzoula Dblpdaexihei}; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}; Apostolos P. Fournaris {Apostolos P. Fournaris Dblpidxegcc}
+@session Session 4: Hardware circuit security | 
+Using Convolutional Codes for Key Extraction in SRAM Physical Unclonable Functions | Sven Müelich {Sven Müelich Dblpbejxcgjg}; Sven Puchinger {Sven Puchinger Dblpbejxcecd}; Martin Bossert {Martin Bossert Dblpbdxfghc}
+Towards Inter-Vendor Compatibility of TRNGs for FPGAs | Miloš Grujić {Miloš Grujić Dblpcaaxjhff}; Bohan Yang {Bohan Yang Dblpbecxbgibyb}; Vladimir Rožić {Vladimir Rožić Dblpjexhhig}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
+Two Methods of the Clock Jitter Measurement Aimed at Embedded TRNG testing | Oto Petura {Oto Petura Dblpbigxihgf}; Marek Laban {Marek Laban Dblpcagxjbgh}; Elie Noumon Allini {Elie Noumon Allini Dblpcbixbbdi}; Viktor Fischer {Viktor Fischer Dblpfjxcjcg}
+Random Bit Generation Based on The Association of Serial CBRAM Devices | Daniel Arumí {Daniel Arumí Dblpdjxeaaj}; Salvador Manich {Salvador Manich Dblpcgxcbej}; Rosa Rodríguez-Montañés {Rosa Rodríguez-Montañés Dblpdhxebge}
+Hardware Trojan Detection and Obfuscation based on Approximate Circuits | Honorio Martín {Honorio Martín Dblpbfexaahd}; Giorgio Di Natale {Giorgio Di Natale Dblphbxfieh}; Sophie Dupuis {Sophie Dupuis Dblpcexeegg}; Luis Entrena {Luis Entrena Dblpexluisentrena}
+Using different LUT paths to increase area efficiency of RO-PUFs on Altera FPGAs | Linus Feiten {Linus Feiten Dblpgexbbedj}; Karsten Scheibler {Karsten Scheibler Dblpgexbacfh}; Bernd Becker {Bernd Becker Dblpbxberndbecker}; Matthias Sauer {Matthias Sauer Dblphexbbefyc}

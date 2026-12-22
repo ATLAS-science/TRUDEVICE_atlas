@@ -1,0 +1,124 @@
+edition,year,kind,title,people,session,track,programme
+2,2015,session,Opening Session,,,,trudevice2015.txt
+2,2015,talk,TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices,Giorgio Di Natale; Ilia Polian; Lilian Bossuet; Nicolas Sklavos,Opening Session,,trudevice2015.txt
+2,2015,session,Keynote Talk 1,Giorgio Di Natale,,,trudevice2015.txt
+2,2015,keynote,"The pros and cons of technological dispersion for security: PUF, TRNG and side-channel countermeasures",Jean-Luc Danger,Keynote Talk 1,,trudevice2015.txt
+2,2015,session,Session 1,Lilian Bossuet,,,trudevice2015.txt
+2,2015,paper,Analysis and utilization of deviations in RO-PUFs under altered FPGA designs,Linus Feiten; Tobias Martin; Bernd Becker,Session 1,,trudevice2015.txt
+2,2015,paper,Ring Oscillators Analysis for FPGA Security Purposes,Mario Barbareschi; Lionel Torres; Giorgio Di Natale,Session 1,,trudevice2015.txt
+2,2015,paper,Enhanced TERO-PUF design and characterization with FPGA,Cédric Marchand; Abdelkarim Cherkaoui; Lilian Bossuet,Session 1,,trudevice2015.txt
+2,2015,paper,Implementing Reliable Mechanisms for IP Protection on Low-End FPGA devices,Mario Barbareschi; Antonino Mazzeo; Pierpaolo Bagnasco,Session 1,,trudevice2015.txt
+2,2015,session,Poster Session 1,Ilia Polian,,,trudevice2015.txt
+2,2015,poster,Functional Locking Modules for Design Protection of Intellectual Property Cores,Brice Colombier; Lilian Bossuet,Poster Session 1,,trudevice2015.txt
+2,2015,poster,3D-NoC protection capabilities and threats: The TSV risk,Martha Johanna Sepúlveda; Guy Gogniat; Marius Strum,Poster Session 1,,trudevice2015.txt
+2,2015,poster,Hardware Trojans in TRNGs,Honorio Martín; Pedro Peris-Lopez; Enrique San Millán; Juan E. Tapiador; Nicolas Sklavos,Poster Session 1,,trudevice2015.txt
+2,2015,poster,Development of a Layout-Level Hardware Obfuscation Tool,Shweta Malik; Georg T. Becker; Christof Paar; Wayne P. Burleson,Poster Session 1,,trudevice2015.txt
+2,2015,poster,GET - Program for the Generation and Analysis on Nonlinear Elements,Stjepan Picek; Lejla Batina,Poster Session 1,,trudevice2015.txt
+2,2015,poster,Why you should care about leading-edge Software Engineering?,Tiziana Margaria,Poster Session 1,,trudevice2015.txt
+2,2015,poster,Error detection and correction for lightweight cryptographic algorithms,Francesco Regazzoni; Andrey Bogdanov; Luca Breveglieri; Israel Koren,Poster Session 1,,trudevice2015.txt
+2,2015,poster,Fine grain partial reconfiguration for fault emulation and precise LUT modification,Luis Andrés Cardona; Bibiana Lorente; Carles Ferrer,Poster Session 1,,trudevice2015.txt
+2,2015,session,Session 2,Nicolas Sklavos,,,trudevice2015.txt
+2,2015,paper,Hierarchical Secure DfT,Mafalda Cortez; Said Hamdioui; Giorgio Di Natale; Marie-Lise Flottes; Bruno Rouzeyre,Session 2,,trudevice2015.txt
+2,2015,paper,Integrated Sensors: A Backdoor for Hardware Trojan Activation,Xuan Thuy Ngo; Zakaria Najm; Shivam Bhasin; Sylvain Guilley; Jean-Luc Danger,Session 2,,trudevice2015.txt
+2,2015,session,Keynote Talk 2,Ilia Polian,,,trudevice2015.txt
+2,2015,keynote,Protecting Cryptographic Implementations on Reconfigurable Devices,Tim Güneysu,Keynote Talk 2,,trudevice2015.txt
+2,2015,session,Session 3,Lilian Bossuet,,,trudevice2015.txt
+2,2015,paper,Towards Generic Countermeasures Against Fault Injection Attacks,Pablo Rauzy; Sylvain Guilley,Session 3,,trudevice2015.txt
+2,2015,paper,Analysis of laser-induced errors: RTL fault model versus layout locality characteristics,Athanasios Papadimitriou; David Hély; Vincent Beroulle; Paolo Maistri; Régis Leveugle,Session 3,,trudevice2015.txt
+2,2015,paper,Sensitivity to fault laser injection: a comparison between 28nm bulk and FD-SOI technology,Stephan De Castro; Giorgio Di Natale,Session 3,,trudevice2015.txt
+2,2015,paper,Dynamic Fault Model for Long Duration Laser-Induced Fault Simulation,Feng Lu; Giorgio Di Natale; Marie-Lise Flottes; Bruno Rouzeyre,Session 3,,trudevice2015.txt
+2,2015,session,Poster Session 2,Nicolas Sklavos,,,trudevice2015.txt
+2,2015,poster,The Influence of Real-Time Scheduling on Differential Power Analysis Attacks,Ke Jiang; Lejla Batina; Petru Eles; Zebo Peng,Poster Session 2,,trudevice2015.txt
+2,2015,poster,Exploring RNS in the design of improved RSA implementations,Juvenal Araujo; Pedro Miguens Matutino; Leonel Sousa; Ricardo Chaves,Poster Session 2,,trudevice2015.txt
+2,2015,poster,CAESAR and NORX - Developing the Future of Authenticated Encryption,Jean-Philippe Aumasson; Philipp Jovanovic; Samuel Neves,Poster Session 2,,trudevice2015.txt
+2,2015,poster,Power and Electromagnetic Analysis for Online Template Attacks,Margaux Dugardin; Louiza Papachristodoulou; Zakaria Najm; Lejla Batina; Jean-Luc Danger; Sylvain Guilley; Jean-Christophe Courrège; Anne-Sophie Rivemale; Carine Therond,Poster Session 2,,trudevice2015.txt
+2,2015,poster,Search Strategy for Fault Injection using Memetic Algorithms,Stjepan Picek; Pieter Buzing; Lejla Batina,Poster Session 2,,trudevice2015.txt
+2,2015,poster,Insights into the Correlation between the Processed Data and its Power Traces,Miryam Haber; Binyamin Frankel; Moshe Avital; Itamar Levi; Osnat Keren; Alexander Fish,Poster Session 2,,trudevice2015.txt
+2,2015,poster,Tuning of randomized windows against simple power analysis for scalar multiplication on elliptic curves,Simon Pontié; Paolo Maistri; Régis Leveugle,Poster Session 2,,trudevice2015.txt
+2,2015,session,Session 4,Giorgio Di Natale,,,trudevice2015.txt
+2,2015,paper,Public Key cryptographic primitive design and protection against fault and power analysis attacks,Apostolos P. Fournaris; Nicolas Sklavos,Session 4,,trudevice2015.txt
+2,2015,paper,On the Use of Error Detecting and Correcting Codes to Boost Security in Caches against Side Channel Attacks,Madalin Neagu; Salvador Manich; Liviu Miclea,Session 4,,trudevice2015.txt
+2,2015,paper,A Side-Channel Attack Against Secret Permutation on an Embedded McEliece Cryptosystem,Tania Richmond; Martin Petrvalsky; Milos Drutarovský,Session 4,,trudevice2015.txt
+2,2015,session,Session 5,Nicolas Sklavos,,,trudevice2015.txt
+2,2015,paper,Investigating TERO for Hardware Trojan Horse Detection,Paris Kitsos; Artemios G. Voyiatzis,Session 5,,trudevice2015.txt
+2,2015,paper,Insertion and evaluation of Hardware Trojans in Processors,Ioannis Voyiatzis; Costas Efstathiou; Thanos Milidonis,Session 5,,trudevice2015.txt
+2,2015,paper,Security of ICs from Hardware Trojans,Georgina Kalogeridou; Andrew W. Moore; Nicolas Sklavos; Odysseas G. Koufopavlou,Session 5,,trudevice2015.txt
+2,2015,talk,HINT: Holistic Approaches for Integrity of ICT-Systems,Ingrid Verbauwhede; Dave Singelée,Session 5,,trudevice2015.txt
+2,2015,panel,Conclusions & Outlook: Round Table,Giorgio Di Natale; Ilia Polian; Lilian Bossuet; Nicolas Sklavos,Session 5,,trudevice2015.txt
+3,2015,keynote,Physical(ly) unclonable functions: dreams and reality,Ingrid Verbauwhede,,,trudevice2015b.txt
+3,2015,session,"Attacks, evaluation and testing strategies",,,,trudevice2015b.txt
+3,2015,paper,Multi-segment Enhanced Scan-chains for Secure ICs,Mafalda Cortez; Said Hamdioui; Giorgio Di Natale; Marie-Lise Flottes; Bruno Rouzeyre; Ilia Polian,"Attacks, evaluation and testing strategies",,trudevice2015b.txt
+3,2015,paper,JTAG Combined Attacks,Benoit Gonzalvo; Eric Bourbao; Lilian Bossuet; Fabien Majéric,"Attacks, evaluation and testing strategies",,trudevice2015b.txt
+3,2015,paper,Exploiting Custom Sensors to Leak Secret Keys,Xuan Thuy Ngo; Zakaria Najm; Shivam Bhasin; Debapriya Basu Roy; Sylvain Guilley; Jean-Luc Danger,"Attacks, evaluation and testing strategies",,trudevice2015b.txt
+3,2015,paper,Precise Laser Fault injections into 90 nm and 45 nm SRAM-cells,Bodo Selmke; Stefan Brummer; Johann Heyszl; Georg Sigl,"Attacks, evaluation and testing strategies",,trudevice2015b.txt
+3,2015,keynote,Security trends in mobile solutions,Marc Witteman,"Attacks, evaluation and testing strategies",,trudevice2015b.txt
+3,2015,session,Secure hardware design,,,,trudevice2015b.txt
+3,2015,paper,Pushing the Limits: Ultra-Lightweight AES on Reconfigurable Hardware,Pascal Sasdrich; Tim Güneysu,Secure hardware design,,trudevice2015b.txt
+3,2015,paper,Zero Bit-Error-Rate Weak PUF based on Spin-Transfer-Torque MRAM Memories,Elena Ioana Vatajelu; Giorgio Di Natale; Paolo Prinetto,Secure hardware design,,trudevice2015b.txt
+3,2015,paper,Binary Edwards Curve Design Strategy for Efficient and Power Attack Resistant Architectures,Apostolos P. Fournaris; Nicolas Sklavos,Secure hardware design,,trudevice2015b.txt
+3,2015,paper,"SEcube: The most advanced, Open Source Security Platform in a Single Chip",Antonio Varriale; Elena Ioana Vatajelu; Giorgio Di Natale; Paolo Prinetto; Tiziana Margaria,Secure hardware design,,trudevice2015b.txt
+3,2015,session,Posters,,,,trudevice2015b.txt
+3,2015,poster,Modeling and Analyzing Bistable Ring Based PUFs,Robert Hesselbarth; Salvador Manich; Georg Sigl,Posters,,trudevice2015b.txt
+3,2015,poster,High Performance FPGA Fault Injection Platform,Anton Biasizzo; Franc Novak; Gašper Kojek,Posters,,trudevice2015b.txt
+3,2015,poster,Protecting Multilevel Memories from Fault Attacks Using Robust Codes,Yaara Neumeier; Osnat Keren,Posters,,trudevice2015b.txt
+3,2015,poster,Masked Implementations: The Last Mile,Kostas Papagiannopoulos,Posters,,trudevice2015b.txt
+3,2015,poster,Design of the Secure Execution PUF-based Processor (SEPP),Stephan Kleber; Florian Unterstein; Matthias Matousek; Frank Kargl; Frank Slomka; Matthias Hiller,Posters,,trudevice2015b.txt
+4,2016,session,Opening Session,,,,trudevice2016.txt
+4,2016,talk,TRUDEVICE: Trustworthy Manufacturing and Utilization of Secure Devices,Giorgio Di Natale; Ilia Polian; Francesco Regazzoni; Nicolas Sklavos,Opening Session,,trudevice2016.txt
+4,2016,session,Keynote Talk 1,Ilia Polian,,,trudevice2016.txt
+4,2016,keynote,On the need for side-channel protection for IoT devices,Elke De Mulder,Keynote Talk 1,,trudevice2016.txt
+4,2016,session,Session 1,Tim Güneysu,,,trudevice2016.txt
+4,2016,paper,Assessment of the laser-induced fault model towards continuous CMOS technology shrinkage,Jean-Max Dutertre; Philippe Candelier; Clément Champeix; Stephan De Castro; Giorgio Di Natale; Marie-Lise Flottes; Marc Lacruche; Mathieu Lisart; Jean-Baptiste Rigaud; Cyril Roscian; Bruno Rouzeyre; Alexandre Sarafianos,Session 1,,trudevice2016.txt
+4,2016,paper,Reliability Model of TMR System Considering Transient Faults,Martin Danhel; Filip Štěpánek; Hana Kubátová,Session 1,,trudevice2016.txt
+4,2016,paper,"Scan Chain Encryption for the Test, Diagnosis and Debug of Secure Circuits",Giorgio Di Natale; Marie-Lise Flottes; Bruno Rouzeyre; Paolo Prinetto; Marco Restifo,Session 1,,trudevice2016.txt
+4,2016,paper,Evolutionary Algorithms and the Design of S-boxes for Energy Efficient Ciphers,Stjepan Picek; Bohan Yang; Vladimir Rožić; Nele Mentens; Ingrid Verbauwhede,Session 1,,trudevice2016.txt
+4,2016,session,Poster Session 1,Nicolas Sklavos,,,trudevice2016.txt
+4,2016,poster,A 16-bit FPGA processor for pi-Cipher,Mohamed El-Hadedy; Hristina Mihajloska; Danilo Gligoroski; Kevin Skadron,Poster Session 1,,trudevice2016.txt
+4,2016,poster,Cyber Attack/Defense Algorithms Based on Data Hiding in Compressed Video Stream,Yaron Amsalem; Ofer Hadar,Poster Session 1,,trudevice2016.txt
+4,2016,poster,Characterization of high-speed Q-RNG using CMOS photon counting detectors,Emna Amri; Samuel Burri; Yacine Felk; Francesco Regazzoni; Damien Stucki; Siddharth Sinha; Edoardo Charbon; Hugo Zbinden,Poster Session 1,,trudevice2016.txt
+4,2016,poster,Protecting FPGA targets in hostile environment: A proposition for kill-switch in FPGA,Debapriya Basu Roy; Shivam Bhasin; Jean-Luc Danger; Debdeep Mukhopadhyay; Sylvain Guilley,Poster Session 1,,trudevice2016.txt
+4,2016,session,Session 2,Stjepan Picek,,,trudevice2016.txt
+4,2016,paper,Utilizing Intrinsic Delay Variability in Complex Digital Circuits for Defining PUF Behavior,Matthias Sauer; Linus Feiten; Bernd Becker; Ulrich Rührmair; Ilia Polian,Session 2,,trudevice2016.txt
+4,2016,paper,Key reconciliation protocol application to error correction in silicon PUF responses,Brice Colombier; Lilian Bossuet; David Hély,Session 2,,trudevice2016.txt
+4,2016,paper,On metrics to quantify the inter-device uniqueness of Physically Unclonable Functions,Linus Feiten; Matthias Sauer; Bernd Becker,Session 2,,trudevice2016.txt
+4,2016,paper,TOTAL: TRNG On-the-fly Testing for Attack detection using Lightweight hardware,Bohan Yang; Vladimir Rožić; Nele Mentens; Wim Dehaene; Ingrid Verbauwhede,Session 2,,trudevice2016.txt
+4,2016,paper,STT-MTJ-Based True Random Number Generator,Elena Ioana Vatajelu; Giorgio Di Natale; Paolo Prinetto,Session 2,,trudevice2016.txt
+4,2016,session,Keynote Talk 2,Giorgio Di Natale,,,trudevice2016.txt
+4,2016,keynote,Implant security: The new deep end,Christos Strydis,Keynote Talk 2,,trudevice2016.txt
+4,2016,session,Session 3,Nele Mentens,,,trudevice2016.txt
+4,2016,paper,Malicious hardware logic detection based on combinatorial testing,Paris Kitsos; Dimitris E. Simos; Kyriakos Stefanidis; Artemios G. Voyiatzis,Session 3,,trudevice2016.txt
+4,2016,paper,Duplication-based Concurrent Detection of Hardware Trojans in Integrated Circuits,Palanichamy Manikandan; Papa-Sidy Ba; Sophie Dupuis; Marie-Lise Flottes; Giorgio Di Natale; Bruno Rouzeyre,Session 3,,trudevice2016.txt
+4,2016,paper,Low-Overhead Hardware Trojan insertion in Cryptographic ICs,Ioannis Voyiatzis; P. Kyrkos; Thanos Milidonis; Costas Efstathiou,Session 3,,trudevice2016.txt
+4,2016,session,Session 4,Nicolas Sklavos,,,trudevice2016.txt
+4,2016,paper,Automatic Side-Channel Leakage Mitigation at the Micro-Architecture Level,Hermann Seuschek,Session 4,,trudevice2016.txt
+4,2016,paper,Design and implementation of a waveform-matching based triggering system,Arthur Beckers; Josep Balasch; Benedikt Gierlichs; Ingrid Verbauwhede,Session 4,,trudevice2016.txt
+4,2016,paper,GliFreD: Glitch-Free Duplication Towards Power-Equalized Circuits on FPGAs,Alexander Wild; Amir Moradi; Tim Güneysu,Session 4,,trudevice2016.txt
+4,2016,session,Session 5,,,,trudevice2016.txt
+4,2016,paper,Extending Remote Attestation for Hardware Reconfigurable Trusted Platforms,Domenico Amelino; Mario Barbareschi; Alessandro Cilardo; Antonino Mazzeo,Session 5,,trudevice2016.txt
+4,2016,paper,AndTrojanID? Android Trojans Identification Using Dynamic Feature,Jelena Milosevic; Alberto Ferrante; Miroslaw Malek,Session 5,,trudevice2016.txt
+4,2016,paper,Study of Security-Awareness in Cyber-Physical Internet of Things,Viacheslav Izosimov; Martin Törngren,Session 5,,trudevice2016.txt
+4,2016,paper,An FPGA Based Third-Party Intellectual Property Isolation Mechanism,Mario Barbareschi; Salvatore Miranda; Antonino Mazzeo,Session 5,,trudevice2016.txt
+6,2018,session,Session 1: Physical attacks,,,,trudevice2018.txt
+6,2018,paper,Automatic Application of Side Channel Countermeasures: History and Perspectives,Francesco Regazzoni,Session 1: Physical attacks,,trudevice2018.txt
+6,2018,session,Poster Session 1,,,,trudevice2018.txt
+6,2018,poster,Dummy rounds side-channel attack protection of round-based encryption algorithms,Stanislav Jeřábek; Jan Schmidt; Martin Novotný,Poster Session 1,,trudevice2018.txt
+6,2018,poster,A New Metric for the Side-Channel Vulnerability Evaluation?,Jan Bělohoubek; Petr Fišer; Jan Schmidt,Poster Session 1,,trudevice2018.txt
+6,2018,poster,Influence of Fault-Tolerance Techniques on Power-Analysis Resistance of AES implemented in FPGA,Vojtěch Miškovský; Hana Kubátová; Martin Novotný,Poster Session 1,,trudevice2018.txt
+6,2018,session,Session 2: Active attacks and systems integrity,,,,trudevice2018.txt
+6,2018,paper,A Hybrid Approach for Ensuring the Security of Hardware Control Systems,Maha Naceur; Ulrich Kühne; Jean-Luc Danger,Session 2: Active attacks and systems integrity,,trudevice2018.txt
+6,2018,paper,On Security Metrics for Evaluating Fault-injection Countermeasures,Maël Gay; Batya Karp; Osnat Keren; Ilia Polian,Session 2: Active attacks and systems integrity,,trudevice2018.txt
+6,2018,paper,SCA & Glitch Rogue: An Accurate Side Channel Analysis and Glitch Attack Evaluation Platform for Embedded Systems,Athanasios Papadimitriou; David Hély,Session 2: Active attacks and systems integrity,,trudevice2018.txt
+6,2018,paper,Nonlinear Codes for Control Flow Checking,Giorgio Di Natale; Osnat Keren,Session 2: Active attacks and systems integrity,,trudevice2018.txt
+6,2018,session,Session 3: Design and test of secure hardware,,,,trudevice2018.txt
+6,2018,paper,Does stream cipher-based scan chains encryption really prevent scan attacks?,Mathieu Da Silva; Marie-Lise Flottes; Giorgio Di Natale; Bruno Rouzeyre,Session 3: Design and test of secure hardware,,trudevice2018.txt
+6,2018,session,Poster Session 2,,,,trudevice2018.txt
+6,2018,poster,Dynamic reconfiguration used for side channel attacks protection of various encryption algorithms,Jan Brejník; Stanislav Jeřábek; Martin Novotný,Poster Session 2,,trudevice2018.txt
+6,2018,poster,Xilinx 7-Series FPGA Based Evaluation Platform for Physically Unclonable Function,Matěj Bartík,Poster Session 2,,trudevice2018.txt
+6,2018,poster,Design and Implementation of a Security Processor for Satellite Communication Systems,Stavroula Zouzoula; Nicolas Sklavos; Apostolos P. Fournaris,Poster Session 2,,trudevice2018.txt
+6,2018,session,Session 4: Hardware circuit security,,,,trudevice2018.txt
+6,2018,paper,Using Convolutional Codes for Key Extraction in SRAM Physical Unclonable Functions,Sven Müelich; Sven Puchinger; Martin Bossert,Session 4: Hardware circuit security,,trudevice2018.txt
+6,2018,paper,Towards Inter-Vendor Compatibility of TRNGs for FPGAs,Miloš Grujić; Bohan Yang; Vladimir Rožić; Ingrid Verbauwhede,Session 4: Hardware circuit security,,trudevice2018.txt
+6,2018,paper,Two Methods of the Clock Jitter Measurement Aimed at Embedded TRNG testing,Oto Petura; Marek Laban; Elie Noumon Allini; Viktor Fischer,Session 4: Hardware circuit security,,trudevice2018.txt
+6,2018,paper,Random Bit Generation Based on The Association of Serial CBRAM Devices,Daniel Arumí; Salvador Manich; Rosa Rodríguez-Montañés,Session 4: Hardware circuit security,,trudevice2018.txt
+6,2018,paper,Hardware Trojan Detection and Obfuscation based on Approximate Circuits,Honorio Martín; Giorgio Di Natale; Sophie Dupuis; Luis Entrena,Session 4: Hardware circuit security,,trudevice2018.txt
+6,2018,paper,Using different LUT paths to increase area efficiency of RO-PUFs on Altera FPGAs,Linus Feiten; Karsten Scheibler; Bernd Becker; Matthias Sauer,Session 4: Hardware circuit security,,trudevice2018.txt

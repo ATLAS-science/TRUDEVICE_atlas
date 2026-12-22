@@ -1,0 +1,21 @@
+# Settings of the TRUDEVICE atlas. Read by tools/build_atlas.py.
+id: trudevice
+short: "TRUDEVICE"
+name: "Workshop on Trustworthy Manufacturing and Utilization of Secure Devices"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/TRUDEVICE_atlas
+site: https://atlas-science.github.io/TRUDEVICE_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the Workshop on Trustworthy Manufacturing and Utilization of Secure Devices (TRUDEVICE):
+  a workshop on chips that can be trusted: that keep their secrets, are no copies and hide no traps. The European network of the same name (COST Action IC1204) held it with the test symposium ETS in 2013, with DATE in 2015, 2016 and 2018, with the cryptography conference CHES in 2015, and closed the project with a conference of its own in Barcelona in 2016.
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2013 and of the Barcelona conference of 2016.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.
